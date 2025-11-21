@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeuroLearn AI – Smarter lernen. Einfach effizient.</title>
+<style>
+  :root{
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --primary: #122050;   /* dunkles blau */
+    --accent: #7a4cff;    /* violett */
+    --muted: #667085;
+    --radius: 12px;
+    --glass: rgba(255,255,255,0.6);
+  }
+  body{
+    margin:0;
+    font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+    background: linear-gradient(180deg, #f6f8ff 0%, #fbfcff 100%);
+    color: #111827;
+    -webkit-font-smoothing:antialiased;
+  }
+  header{
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  header .logo{
+    width:140px;
+    height:auto;
+    display:block;
+    margin:0 auto 12px auto;
+  }
+  header h1{ font-size:34px; margin:6px 0; font-weight:700; letter-spacing:0.2px; }
+  header p.lead{ margin:0; opacity:0.95; font-size:16px; }
+
+  nav{
+    background: rgba(255,255,255,0.98);
+    display:flex;
+    justify-content:center;
+    gap:22px;
+    padding:12px;
+    box-shadow: 0 6px 18px rgba(17,24,39,0.06);
+    position:sticky;
+    top:0;
+    z-index:20;
+  }
+  nav a{ color:var(--primary); text-decoration:none; font-weight:600; }
+  nav a:hover{ color:var(--accent); }
+
+  .container{ max-width:1100px; margin:36px auto; padding:0 20px; }
+
+  .card{
+    background:var(--card);
+    border-radius:var(--radius);
+    box-shadow: 0 10px 30px rgba(17,24,39,0.06);
+    padding:26px;
+    margin-bottom:26px;
+  }
+
+  h2{ color:var(--primary); margin:0 0 10px 0; font-size:22px; }
+  h3{ color:var(--primary); margin:8px 0; font-size:18px; }
+  p{ color: #1f2937; margin:8px 0 12px 0; line-height:1.55; }
+
+  /* Pricing table */
+  .pricing-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    gap:18px;
+  }
+  .plan{
+    border-radius:12px;
+    padding:18px;
+    background: linear-gradient(180deg, rgba(122,76,255,0.06), rgba(122,76,255,0.02));
+    border:1px solid rgba(122,76,255,0.12);
+  }
+  .plan h4{ margin:0 0 8px 0; font-size:18px; color:var(--primary); }
+  .price{ font-size:22px; color:var(--primary); font-weight:700; margin:6px 0; }
+  .plan ul{ margin:10px 0 0 18px; color:var(--muted); }
+  .btn{
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    color:white;
+    display:inline-block;
+    padding:10px 14px;
+    border-radius:10px;
+    text-decoration:none;
+    margin-top:12px;
+    font-weight:700;
+  }
+
+  /* features & tech */
+  .two-col{ display:grid; grid-template-columns: 1fr 1fr; gap:18px; }
+  .mono{ font-family: "Courier New", monospace; background:#f3f4f6; padding:10px; border-radius:8px; overflow:auto; }
+
+  table{ width:100%; border-collapse:collapse; margin-top:10px; }
+  table th, table td{ padding:10px; border:1px solid #e6e9ef; text-align:left; }
+  table th{ background: linear-gradient(90deg, rgba(18,32,80,0.04), rgba(122,76,255,0.02)); color:var(--primary); }
+
+  footer{ text-align:center; padding:24px 14px; color:white; background:linear-gradient(90deg,var(--primary),var(--accent)); margin-top:20px; }
+
+  /* responsive */
+  @media (max-width:840px){
+    .two-col{ grid-template-columns: 1fr; }
+    header h1{ font-size:28px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <!-- Lokale Logo-Datei: Pfad wie von dir hochgeladen -->
+  <img src="/mnt/data/A_logo_for_NeuroLearn_AI_features_a_brain_icon_to_.png" alt="NeuroLearn AI Logo" class="logo">
+  <h1>NeuroLearn AI</h1>
+  <p class="lead">Dein Denken. Deine KI. Dein Weg zum Wissen.</p>
+</header>
+
+<nav>
+  <a href="#start">Startseite</a>
+  <a href="#angebote">Angebote & Preise</a>
+  <a href="#leistungen">Leistungen (Details)</a>
+  <a href="#leitbild">Unternehmensleitbild</a>
+  <a href="#tech">Technik & Datenschutz</a>
+  <a href="#kontakt">Kontakt</a>
+  <a href="#impressum">Impressum</a>
+</nav>
+
+<div class="container">
+
+  <!-- START -->
+  <section id="start" class="card">
+    <h2>Willkommen bei NeuroLearn AI</h2>
+    <p>
+      NeuroLearn AI ist eine KI-gestützte Lernplattform, die Inhalte automatisch an die individuelle
+      Art und Weise des Lernens anpasst. Wir kombinieren modernste Machine-Learning-Modelle mit
+      psychologischen Erkenntnissen, um Lernwege personalisiert, effizient und nachhaltig zu gestalten.
+    </p>
+
+    <div class="two-col">
+      <div>
+        <h3>Kurz: Was wir liefern</h3>
+        <ul>
+          <li>Adaptive Lernpfade (visuell, auditiv, kinästhetisch oder textbasiert)</li>
+          <li>Progressives Spaced Repetition & Konsolidierungsaufgaben</li>
+          <li>Personalisiertes Dashboard & Reports</li>
+          <li>Optionale persönliche psychologische Testung (Vor-Ort)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Für wen?</h3>
+        <p>Schüler, Studierende, Lehrer, Bildungsinstitutionen und Unternehmen, die individuelles Lernen
+           langfristig etablieren möchten.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANGEBOTE & PREISE -->
+  <section id="angebote" class="card">
+    <h2>Angebote & Preise</h2>
+    <p>Unsere Preisstruktur ist bewusst fair, konkurrenzfähig und so gestaltet, dass Bildung für viele verfügbar bleibt.</p>
+
+    <div class="pricing-grid">
+      <div class="plan">
+        <h4>Basic</h4>
+        <div class="price">6,49 € / Monat</div>
+        <ul>
+          <li>Digitale Lerntyp-Umfrage (10 Fragen)</li>
+          <li>Personalisierte Lernempfehlungen</li>
+          <li>Standard-Dashboard & Fortschritts-Tracking</li>
+          <li>E-Mail-Support</li>
+        </ul>
+        <a class="btn" href="#kontakt">Jetzt testen</a>
+      </div>
+
+      <div class="plan">
+        <h4>Premium</h4>
+        <div class="price">9,99 € / Monat</div>
+        <ul>
+          <li>Alle Basic-Funktionen</li>
+          <li>Tiefere KI-Analysen & individuelle Lernpläne</li>
+          <li>Offline-Export & CSV-Berichte</li>
+          <li>Priorisierter Support</li>
+        </ul>
+        <a class="btn" href="#kontakt">Premium wählen</a>
+      </div>
+
+      <div class="plan">
+        <h4>Pro (mit persönlichem Psychologentest)</h4>
+        <div class="price">14,99 € / Monat + einmalig 15 € für Test</div>
+        <ul>
+          <li>Alle Premium-Funktionen</li>
+          <li>Persönlicher, vor-Ort psychologischer Test (nur nach Termin)</li>
+          <li>Individuelle, wissenschaftlich begründete Auswertung</li>
+          <li>Follow-up Coaching-Sessions (optional)</li>
+        </ul>
+        <a class="btn" href="#kontakt">Pro buchen</a>
+      </div>
+
+      <div class="plan">
+        <h4>Schullizenz (Beispiel)</h4>
+        <div class="price">1,99 € / Schüler / Monat</div>
+        <ul>
+          <li>Lehrer-Dashboard mit Klassenstatistiken</li>
+          <li>Schul-Administration & DSGVO-konforme Datenhaltung</li>
+          <li>Staff-Trainings für Lehrkräfte</li>
+        </ul>
+        <a class="btn" href="#kontakt">Angebot anfragen</a>
+      </div>
+    </div>
+
+    <p style="margin-top:14px; color:var(--muted); font-size:14px;">
+      Hinweis: Der persönliche psychologische Test ist ein freiwilliges Zusatzangebot und wird persönlich
+      von zertifizierten Psychologen in angeschlossenen Partnerpraxen durchgeführt. Die Basis-Lernerkennung
+      funktioniert vollumfänglich digital mittels unserer wissenschaftlich validierten Umfrage.
+    </p>
+  </section>
+
+  <!-- LEISTUNGEN (DETAILS) -->
+  <section id="leistungen" class="card">
+    <h2>Leistungen – im Detail</h2>
+
+    <h3>Adaptive Lernpfade</h3>
+    <p>
+      Unsere Algorithmen erstellen auf Basis der Benutzerantworten und des Lernverhaltens adaptive
+      Pfade. Der Kern besteht aus einer Kombination von:
+      <strong>Reinforcement-Learning</strong> für individuelle Sequenzoptimierung, <strong>Transformer-basierten</strong>
+      Textverständnismodellen für Erklärungen und einem klassischen <em>spaced repetition</em> Scheduler.
+    </p>
+
+    <h3>Psychologische Tests (persönlich)</h3>
+    <p>
+      Die persönlichen Tests werden in Kooperation mit lizenzierten Psychologen durchgeführt. Ablauf:
+    </p>
+    <ol>
+      <li>Online-Terminvereinbarung</li>
+      <li>Einführende digitale Kurzdiagnostik</li>
+      <li>Persönlicher Test in der Partnerpraxis (60–90 Min.)</li>
+      <li>Wissenschaftliche Auswertung & Integration in das Lernprofil</li>
+    </ol>
+    <p>
+      Die Ergebnisse werden nach Einverständnis des Nutzers verschlüsselt gespeichert und fließen in maßgeschneiderte
+      Lernstrategien ein. Die persönliche Testung ist optional und verbessert die Präzision der KI-Modelle.
+    </p>
+
+    <h3>Reporting & Monitoring</h3>
+    <p>Automatische Reports, Lehrer- und Eltern-Dashboards sowie exportierbare CSV/JSON-Daten für Analysezwecke.</p>
+
+    <h3>Schulungen & Implementierung</h3>
+    <p>Wir unterstützen Schulen und Unternehmen bei der Implementierung, inklusive Schulungen und API-Integration.</p>
+
+    <h3>API & Integrationen</h3>
+    <p class="mono">
+      REST API (JSON), Webhooks, SCORM-Export, Single-Sign-On (SAML / OAuth2). Dokumentation: /api/docs
+    </p>
+
+  </section>
+
+  <!-- LEITBILD -->
+  <section id="leitbild" class="card">
+    <h2>Unternehmensleitbild</h2>
+
+    <h3>Unsere Vision</h3>
+    <p>"Jeder Mensch soll so lernen, wie er denkt." Wir wollen Lernen so individuell und effizient gestalten, dass Wissensbarrieren verschwinden.</p>
+
+    <h3>Unsere Mission</h3>
+    <p>Durch die Verbindung von Psychologie und KI ermöglichen wir personalisierte, nachhaltige Lernprozesse, die Menschen befähigen und motivieren.</p>
+
+    <h3>Werte & Mitarbeiterorientierung</h3>
+    <p>
+      Als technologiegetriebenes Unternehmen verpflichten wir uns zu ökonomischem, nachhaltigem und sozialem Handeln.
+      Das bedeutet konkret:
+    </p>
+    <ul>
+      <li><strong>Wertschätzung der Mitarbeitenden:</strong> Regelmäßige Weiterbildungen, faire Vergütung, flexible Arbeitszeitmodelle und ein betriebliches Gesundheitsprogramm.</li>
+      <li><strong>Fokus auf Diversität:</strong> Wir fördern Vielfalt in Teams und stellen Barrierefreiheit in Produkten sicher.</li>
+      <li><strong>Ökonomische Verantwortung:</strong> Nachhaltiges Wachstum, Kosten-Effizienz durch Cloud-Architekturen und wirkungsorientierter Ressourceneinsatz.</li>
+    </ul>
+
+    <h3>Wie wir Mitarbeiter schützen und fördern</h3>
+    <ul>
+      <li>Onboarding-Programme mit technischem Mentoring</li>
+      <li>Career-Path-Pläne und Bildungszuschüsse</li>
+      <li>Regelmäßige Code-Reviews, Pair-Programming und Security-Trainings</li>
+    </ul>
+  </section>
+
+  <!-- TECHNIK & DATENSCHUTZ -->
+  <section id="tech" class="card">
+    <h2>Technik, Sicherheit & Datenschutz</h2>
+
+    <h3>Technischer Stack (Kurz)</h3>
+    <div class="two-col">
+      <div>
+        <p><strong>Frontend:</strong> React / Next.js oder SPA (Progressive Web App)</p>
+        <p><strong>Backend:</strong> Python (FastAPI) / Node.js (Express)</p>
+        <p><strong>ML:</strong> PyTorch / TensorFlow, Transformers für NLP-Modelle</p>
+        <p><strong>Daten:</strong> PostgreSQL, Redis (Cache), S3-kompatibler Object-Storage</p>
+      </div>
+      <div>
+        <p><strong>Hosting:</strong> Container (Docker, Kubernetes) auf Cloud-Anbietern mit EU-Region</p>
+        <p><strong>CI/CD:</strong> GitHub Actions / GitLab CI</p>
+        <p><strong>Monitoring:</strong> Prometheus, Grafana, ELK-Stack</p>
+      </div>
+    </div>
+
+    <h3>Datenschutz & Compliance</h3>
+    <p>
+      Datenverarbeitung erfolgt DSGVO-konform: pseudonymisierte Speicherung, End-to-end-Verschlüsselung für
+      sensitive Daten, regelmäßige Penetrationstests, datenschutzfreundliche Voreinstellungen (privacy-by-default).
+      Nutzer entscheiden, ob persönliche Testergebnisse dauerhaft gespeichert werden.
+    </p>
+
+    <h3>Sicherheitskonzept (Kurz)</h3>
+    <ul>
+      <li>HTTPS überall, HSTS, CSP</li>
+      <li>Role-based Access Control (RBAC) für interne Accounts</li>
+      <li>Automatisierte Backups, Disaster-Recovery-Plan</li>
+      <li>Verschlüsselung ruhender Daten (AES-256)</li>
+    </ul>
+
+    <h3>Leistungskennzahlen (Beispiele)</h3>
+    <table>
+      <tr><th>KPI</th><th>Ziel (Jahr 3)</th></tr>
+      <tr><td>Aktive Abonnenten</td><td>20.000</td></tr>
+      <tr><td>Retention (6 Monate)</td><td>58 %</td></tr>
+      <tr><td>API-Antwortzeit (p95)</td><td>< 350 ms</td></tr>
+    </table>
+
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="card">
+    <h2>FAQ – Häufige Fragen</h2>
+
+    <h3>Wie zuverlässig ist der digitale Lerntest?</h3>
+    <p>Die Kurzdiagnostik basiert auf validierten Fragebögen; für höchste Präzision empfehlen wir die persönliche psychologische Testung.</p>
+
+    <h3>Wie läuft die persönliche Testung ab?</h3>
+    <p>Termin online buchen → vor Ort Test (60–90 Min.) → Auswertung und Integrationsmeeting (digital oder vor Ort).</p>
+
+    <h3>Wie sicher sind meine Daten?</h3>
+    <p>DSGVO-konforme Speicherung, Pseudonymisierung, Verschlüsselung und transparente Löschoptionen.</p>
+
+  </section>
+
+  <!-- KONTAKT -->
+  <section id="kontakt" class="card">
+    <h2>Kontakt</h2>
+    <p>Bei Interesse an Pilotprojekten, Schul-Lizenzen oder individuellen Integrationen schreiben Sie bitte:</p>
+    <p><strong>E-Mail:</strong> info@neurolearn-ai.de</p>
+    <p><strong>Telefon:</strong> +49 01223344565</p>
+
+   
+    
+
+    </p>
+  </section>
+
+  <!-- IMPRESSUM -->
+  <section id="impressum" class="card">
+    <h2>Impressum</h2>
+    <p>
+      NeuroLearn AI (in Gründung)<br>
+      Gründer & Geschäftsführer: Yakup Torun, Karlo Markovic, Abdallah Trabelsi <br>
+      Adresse: Rotebühlstraße 101, 70178 Stuttgart<br>
+      E-Mail: info@neurolearn-ai.de
+    </p>
+    <p>Hinweis: Rechtliche Hinweise, AGB und Datenschutz werden vor dem Livegang finalisiert und juristisch geprüft.</p>
+  </section>
+
+</div> <!-- container -->
+
+<footer>
+  © 2025 NeuroLearn AI — Alle Rechte vorbehalten • Designed in Blau-Violett • DSGVO-konform geplant
+</footer>
+
+</body>
+</html>
